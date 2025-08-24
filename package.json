@@ -1,0 +1,13 @@
+{
+  "type": "module",
+  "dependencies": {
+    "@hebcal/core": "^5.9.2",
+    "@hebcal/learning": "^1.5.2",
+    "@hebcal/leyning": "^9.2.5",
+    "axios": "^1.9.0",
+    "cheerio": "^1.0.0",
+    "fs": "^0.0.1-security",
+    "hebcal": "^2.3.2",
+    "path": "^0.12.7"
+  }
+}
