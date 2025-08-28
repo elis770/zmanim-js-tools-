@@ -1,13 +1,20 @@
 {
+  "name": "zmanim-api",
+  "version": "1.0.0",
+  "description": "Un servidor para calcular Zmanim",
+  "main": "server.js",
   "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
   "dependencies": {
-    "@hebcal/core": "^5.9.2",
-    "@hebcal/learning": "^1.5.2",
+    "@hebcal/core": "^5.10.1",
+    "@hebcal/learning": "^6.4.4",
     "@hebcal/leyning": "^9.2.5",
-    "axios": "^1.9.0",
-    "cheerio": "^1.0.0",
-    "fs": "^0.0.1-security",
-    "hebcal": "^2.3.2",
-    "path": "^0.12.7"
+    "@hebcal/triennial": "^6.0.2",
+    "axios": "^1.11.0",
+    "cheerio": "^1.1.2",
+    "express": "^4.21.2"
   }
 }
